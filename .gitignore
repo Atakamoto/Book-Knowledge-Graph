@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data
+data/raw/
+data/processed/
+
+# OS / editors
+.DS_Store
+.vscode/
+
+# Streamlit
+.streamlit/
